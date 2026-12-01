@@ -1,0 +1,61 @@
+name: Website bug report
+description: Report a problem with pulsebot.xyz or the Pulse dashboard.
+title: "[WEBSITE] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Issues are public. Do not include passwords, tokens, personal data,
+        private server/channel names or IDs, invite links, or transcript links.
+        Do not paste a URL containing an OAuth code or other private query value.
+        For security vulnerabilities, use security@pulsebot.xyz instead.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A short description of what is broken.
+      placeholder: What did you expect the site to do?
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      description: Share the public page path only. Remove tokens, OAuth codes, guild IDs, and other private URL values.
+      placeholder: "For example: /documentation/ or /dashboard"
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      description: Include browser/version and desktop or mobile if known.
+      placeholder: "For example: Firefox on Android"
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe what you saw. Remove personal or private details from screenshots and error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions in order. If the problem is intermittent, describe when it occurs.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. See...
+    validations:
+      required: true

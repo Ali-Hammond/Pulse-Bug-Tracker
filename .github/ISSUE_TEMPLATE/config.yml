@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://pulsebot.xyz/.well-known/securitypolicy
+    about: Contact security@pulsebot.xyz instead of posting a vulnerability publicly.

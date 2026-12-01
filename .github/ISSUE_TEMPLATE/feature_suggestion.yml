@@ -1,0 +1,48 @@
+name: Feature suggestion
+description: Suggest an improvement or a new Pulse feature.
+title: "[FEATURE] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Suggestions are public. Do not include passwords, tokens, personal data,
+        private server/channel names or IDs, invite links, or transcript links.
+  - type: input
+    id: summary
+    attributes:
+      label: Suggestion summary
+      description: A short name for the change.
+      placeholder: What would you like Pulse to add or change?
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Pulse area
+      description: Which command, feature, or page would this affect? You can leave this blank if unsure.
+      placeholder: "For example: dashboard, tickets, /report"
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What would you like Pulse to do?
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Who would this help, and in what situation?
+    validations:
+      required: true

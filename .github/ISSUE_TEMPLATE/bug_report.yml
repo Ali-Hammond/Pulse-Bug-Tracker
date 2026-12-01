@@ -1,0 +1,52 @@
+name: Bot bug report
+description: Report a problem with the Pulse Discord bot.
+title: "[BUG] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Issues are public. Do not include passwords, tokens, personal data,
+        private server/channel names or IDs, invite links, or transcript links.
+        For security vulnerabilities, use security@pulsebot.xyz instead.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: A short description of what is broken.
+      placeholder: What broke?
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Pulse area or command
+      description: Which command, feature, or dashboard area is involved? You can leave this blank if unsure.
+      placeholder: "For example: /move-messages, tickets, AutoMod"
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe what you saw. Include the exact error text if available, after removing private details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions in order. If it is intermittent or you cannot reproduce it, explain what you were doing when it occurred.
+      placeholder: |
+        1. Run...
+        2. Select...
+        3. See...
+    validations:
+      required: true
